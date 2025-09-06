@@ -1,0 +1,91 @@
+<!doctype html>
+<html>
+<head>
+<title>Mahendra shah</title>
+<style>
+html,body{
+padding: 0px;
+width: 100%;
+}
+.contect{
+font-size: 76px;
+}
+h1{
+font-size: 85px;
+padding-left: 24px;
+background-color: yellow;
+width: 0px;
+}
+.boader{
+background-color: white;
+padding-left: 635px;
+width: 50%;
+font-size: 80px;
+background-color: yellow;
+}
+h2{
+font-size: 85px;
+padding-left: 46px;
+color: lightcoral;
+}
+.p{
+padding-top: 40px;
+padding-left: 356px;
+font-size: 75px;
+width: 100%;
+}
+.location{
+font-size: 75px;
+background-color:;
+color: white;
+width: 90%;
+padding-left: 226px;
+}
+.expirianc{
+padding-top: 30px;
+width: 90%;
+padding-left: 100px;
+font-width: 30px;
+}
+.prmotion{
+font-size: 75px;
+width: 100%;
+background-color: black;
+color: white;
+}
+.about{
+width: 90%;
+padding-left: 226px;
+background-color: pink;
+font-size: 96px;
+}
+h3{
+padding-left: 30px;
+border-radius: 20px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>Shourya Partap Jan Sewa Kendra Mahendra shah</h1>
+</div>
+<div class="boader">
+<p>Owner of CSC center</p>
+</div>
+<div class="p">
+<h2>Skill</h2>
+<p2>Computer work</p2>
+<p3>Online work</p3>
+</div>
+<div class="about">
+<h3>About</h3>
+<p>I'am expirianc CSC owner and the temporary parmad letter and electicity bills are filled here and all the work related to online are done</p>
+</div>
+<div class="contect">
+<p>CONTECT NO: 9389157356,8958490825</p>
+</div>
+<div class="prmotion">
+<p>@abhinav shah web developer</p>
+</div>
+</body>
+</html>
